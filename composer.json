@@ -1,5 +1,5 @@
 {
-	"name": "cjensenius/egnyte",
+	"name": "radiangeneration/egnyte",
 	"description": "Manage Egnyte uploads with the Egnyte public API",
 	"type": "package",
     "version":"0.0.8",
